@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ricorusso.github.io/atlas-das-vozes/sitemap.xml
